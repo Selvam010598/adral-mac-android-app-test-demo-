@@ -1,1 +1,22 @@
-{"expo":{"name":"SpendWise","slug":"spendwise","version":"1.0.0","orientation":"portrait","icon":"./assets/icon.png","userInterfaceStyle":"automatic","splash":{"image":"./assets/splash.png","resizeMode":"contain","backgroundColor":"#F4F7F5"},"android":{"package":"com.adral.spendwise","versionCode":1},"web":{"favicon":"./assets/icon.png"}}}
+{
+  "expo": {
+    "name": "SpendWise",
+    "slug": "spendwise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F7F5"
+    },
+    "android": {
+      "package": "com.adral.spendwise",
+      "versionCode": 3
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
