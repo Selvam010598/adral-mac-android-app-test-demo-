@@ -1,0 +1,7 @@
+# Android upload key (Adral). Back it up; never commit it.
+.adral/keys/
+
+node_modules/
+.expo/
+android/
+dist/
